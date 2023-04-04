@@ -1,3 +1,9 @@
-Welcome to the dungeons-and-geometry wiki!
 
-- [TODO](https://github.com/papsop/geometry-survival/wiki/TODO)
+# TODO
+- Add an architecture UML or something to this page
+- Responsive UI sizes
+- Saveable settings
+- Floating origin
+- Game difficulty curve
+- Custom window for debugs that supports docking (probably won't be possible because of SFML backend)
+- Background - maybe just a noise texture
