@@ -1,0 +1,5 @@
+- Add an architecture UML or something to this page
+- Responsive UI sizes
+- Saveable settings
+- Floating origin
+- Game difficulty curve
