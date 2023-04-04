@@ -3,3 +3,4 @@
 - Saveable settings
 - Floating origin
 - Game difficulty curve
+- Custom window for debugs that supports docking
