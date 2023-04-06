@@ -10,3 +10,4 @@
 - Better enemy class
   - AI shouldn't be a component
   - Refactor enemy knockback?
+- Front of the ship
