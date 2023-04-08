@@ -8,4 +8,4 @@
 - Custom window for debugs that supports docking (probably won't be possible because of SFML backend)
 - Background - maybe just a noise texture
 - Front of the player
-- Pickable component? Use signal to trigger a callback to give xp/ give boost etc
+- Pickable component? Use a signal to trigger a callback to give experience/boost etc
