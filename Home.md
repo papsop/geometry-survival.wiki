@@ -9,3 +9,4 @@
 - Background - maybe just a noise texture
 - Front of the player
 - Pickable component? Use a signal to trigger a callback to give experience/boost etc
+- AssetManager and finally some sprites?
