@@ -11,3 +11,4 @@
 - ResourceManager and finally some sprites?
 - Replace old debuggable (ViewManager + IViewStrategy) with a new one (RenderManager + VisualDebugContext)
 - Custom `editor.exe` that changes `.yaml` files that game later reads?
+- Try Clang (https://learn.microsoft.com/en-us/cpp/build/clang-support-cmake?view=msvc-170)
