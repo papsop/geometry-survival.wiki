@@ -10,3 +10,4 @@
 - Pickable component? Use a signal to trigger a callback to give experience/boost etc
 - ResourceManager and finally some sprites?
 - Replace old debuggable (ViewManager + IViewStrategy) with a new one (RenderManager + VisualDebugContext)
+- Custom `editor.exe` that changes `.yaml` files that game later reads?
